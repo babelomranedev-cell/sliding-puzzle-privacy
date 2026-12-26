@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sliding Puzzle | Babel (Babel.Omrane.Dev)</title>
+  <meta name="description" content="Privacy Policy for the Android mobile game Sliding Puzzle, published by Babel (Babel.Omrane.Dev). Includes English and Arabic versions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-parchment: #F6F1E9;
+      --surface-white: #FFFFFF;
+      --border-warm: #E6DAC8;
+      --espresso-wood: #3B2516;
+      --espresso-dark: #2B1A0F;
+      --amber-gold: #B7792B;
+      --amber-soft: #FBF4E8;
+      --text-primary: #2D231B;
+      --text-secondary: #6E5D4F;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-parchment);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Arabic typography with crisp offline fallback */
+    .ar-section {
+      font-family: 'Cairo', 'Tajawal', 'Segoe UI', Tahoma, Arial, sans-serif;
+      line-height: 1.85;
+    }
+
+    /* Subtle geometric wood-inspired pattern on header */
+    .hero-pattern {
+      background-color: var(--espresso-wood);
+      background-image:
+        radial-gradient(rgba(183, 121, 43, 0.14) 1px, transparent 1px),
+        linear-gradient(135deg, #3B2516 0%, #2B1A0F 100%);
+      background-size: 20px 20px, 100% 100%;
+    }
+
+    .policy-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 4px 20px rgba(59, 37, 22, 0.05);
+    }
+
+    .accent-badge {
+      background-color: var(--amber-soft);
+      border: 1px solid #E9D3B0;
+      color: #8A581B;
+    }
+
+    .policy-link {
+      color: #9A6420;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color 0.15s ease;
+    }
+
+    .policy-link:hover {
+      color: var(--espresso-wood);
+    }
+
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-warm), transparent);
+    }
+
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #1A1410 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .policy-card {
+        box-shadow: none !important;
+        border: 1px solid #D6C9B8 !important;
+        break-inside: avoid;
+      }
+      .hero-pattern {
+        background: #3B2516 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: #2D231B !important;
+        text-decoration: none !important;
+      }
+      .page-break-before {
+        page-break-before: always;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="min-h-screen antialiased">
+
+  <!-- Sticky Top Navigation Bar -->
+  <nav class="no-print sticky top-0 z-50 border-b border-[#E6DAC8] bg-[#F6F1E9]/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-[#3B2516] no-underline">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-[#3B2516] text-xs font-bold text-[#F6F1E9] shadow-sm">15</span>
+        <span class="text-sm font-bold tracking-tight sm:text-base">Sliding Puzzle</span>
+      </a>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="#english" class="rounded-lg border border-[#E6DAC8] bg-white px-3 py-1.5 text-xs font-semibold text-[#3B2516] transition hover:border-[#B7792B] hover:bg-[#FBF4E8] sm:text-sm">
+          English
+        </a>
+        <a href="#arabic" class="ar-section rounded-lg border border-[#E6DAC8] bg-white px-3 py-1.5 text-xs font-semibold text-[#3B2516] transition hover:border-[#B7792B] hover:bg-[#FBF4E8] sm:text-sm" dir="rtl" lang="ar">
+          العربية
+        </a>
+        <button type="button" onclick="window.print()" class="cursor-pointer rounded-lg bg-[#3B2516] px-3 py-1.5 text-xs font-semibold text-[#F6F1E9] shadow-sm transition hover:bg-[#523420] sm:text-sm">
+          Print / PDF
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Header -->
+  <header class="hero-pattern border-b-4 border-[#B7792B] text-[#F6F1E9]">
+    <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-12">
+      <div class="flex flex-wrap items-center gap-2.5">
+        <span class="inline-flex items-center rounded-full border border-[#B7792B]/60 bg-[#B7792B]/20 px-3 py-1 text-xs font-semibold tracking-wide text-[#F7DFBA]">
+          Sliding Puzzle · Android
+        </span>
+        <span class="inline-flex items-center rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-medium text-[#EDE3D5]">
+          Privacy Policy / سياسة الخصوصية
+        </span>
+      </div>
+      <h1 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        Privacy Policy
+      </h1>
+      <p class="mt-2 text-sm text-[#E5D7C5] sm:text-base">
+        Published by <strong class="font-semibold text-white">Babel (Babel.Omrane.Dev)</strong>
+        <span class="mx-2 text-[#B7792B]">•</span>
+        Last Updated: <strong class="font-semibold text-white">December 26, 2026</strong>
+      </p>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-4xl space-y-10 px-4 py-8 sm:px-6 sm:py-10">
+
+    <!-- =================================================================== -->
+    <!-- ENGLISH SECTION (LTR)                                               -->
+    <!-- =================================================================== -->
+    <section id="english" lang="en" dir="ltr" class="scroll-mt-20 space-y-6">
+
+      <!-- At a Glance Summary Card (EN) -->
+      <div class="policy-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-bold text-[#3B2516] sm:text-xl">At a Glance</h2>
+          <span class="text-xs font-medium text-[#6E5D4F]">Effective: December 26, 2026</span>
+        </div>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold sm:text-left">
+            Local Progress Only
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold sm:text-left">
+            No Account Required
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold sm:text-left">
+            AdMob Banner &amp; Rewarded Ads
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold sm:text-left">
+            UMP Consent Ready
+          </div>
+        </div>
+      </div>
+
+      <!-- Full English Policy Card -->
+      <article class="policy-card divide-y divide-[#EFE6D8] rounded-2xl">
+
+        <!-- 1. Introduction -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">1. Introduction &amp; Overview</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            This Privacy Policy explains how <strong>Babel</strong> (<strong>Babel.Omrane.Dev</strong>) handles information when you use the <strong>Sliding Puzzle</strong> mobile application on Android. By using the app, you agree to the practices described in this policy.
+          </p>
+          <p class="mt-2.5 text-sm text-[#6E5D4F] sm:text-base">
+            <strong>Effective Date / Last Updated:</strong> December 26, 2026.
+          </p>
+        </div>
+
+        <!-- 2. Local Storage -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">2. Information Stored Locally on Your Device</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            Sliding Puzzle does not require creating an account or signing in, and Babel does not operate servers that collect or store your personal data or gameplay profile.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            Gameplay progress is stored strictly locally on your device using local app storage (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]">localStorage</code>). This includes:
+          </p>
+          <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm text-[#2D231B] sm:text-base">
+            <li>Completed stages across 3×3, 4×4, and 5×5 grids (100 stages each).</li>
+            <li>Best time and move star ratings for each stage.</li>
+            <li>Daily challenge streaks and completion history.</li>
+            <li>Unlocked visual themes (Wood, Marble, Gold, and Zellige).</li>
+            <li>Sound preferences and current hint balance.</li>
+          </ul>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>Photo Mode:</strong> If you select an image from your device to play in Photo Mode, the image is processed locally within the game on your device and is never uploaded to any server operated by Babel.
+          </p>
+        </div>
+
+        <!-- 3. Advertising & AdMob -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">3. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            Sliding Puzzle displays <strong>Banner ads</strong> and optional <strong>Rewarded ads</strong> (which players may voluntarily watch to earn +3 hints) served by <strong>Google AdMob</strong> (Google LLC). The app does not use interstitial ads.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            To serve ads, measure performance, and protect against fraud or invalid traffic, Google AdMob and the Google Mobile Ads SDK may automatically collect or process certain data, including:
+          </p>
+          <ul class="mt-3 list-disc space-y-1.5 pl-5 text-sm text-[#2D231B] sm:text-base">
+            <li>Android Advertising ID (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]">AD_ID</code>).</li>
+            <li>IP address (which may be used to infer approximate or coarse location).</li>
+            <li>Device and app metadata (device model, operating system version, screen and language settings).</li>
+            <li>Ad interactions (impressions, clicks, and rewarded ad completions).</li>
+            <li>Diagnostic, crash, and performance data.</li>
+          </ul>
+          <p class="mt-4 text-sm text-[#2D231B] sm:text-base">
+            For more details on how Google collects and processes data, please review:
+          </p>
+          <ul class="mt-2 list-disc space-y-1.5 pl-5 text-sm sm:text-base">
+            <li>
+              <a class="policy-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            </li>
+            <li>
+              <a class="policy-link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>
+            </li>
+            <li>
+              <a class="policy-link" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 4. Consent Management & Privacy Choices -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">4. Consent Management &amp; Your Privacy Choices (GDPR / UK / EEA / Switzerland &amp; CCPA/CPRA)</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            For users in applicable regions—including the European Economic Area (EEA), the United Kingdom, and Switzerland—Sliding Puzzle uses Google’s <strong>User Messaging Platform (UMP)</strong> to request consent before initializing AdMob or loading ads, allowing users to manage personalized versus non-personalized advertising choices.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            You can manage or revoke ad personalization and reset or delete your Advertising ID at any time through your Android device settings (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]">Settings &gt; Google &gt; Ads</code> — exact path varies by manufacturer and OS version), and through in-app privacy options where applicable.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>GDPR Rights (EEA / UK / Switzerland):</strong> Where applicable under data protection law, you have the right to access, rectify, erase, restrict processing, object to processing, request data portability, withdraw consent at any time, and lodge a complaint with a local data protection supervisory authority.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>CCPA/CPRA Notice (California &amp; U.S. State Privacy Laws):</strong> Babel does not sell users’ personal information. Users may limit targeted advertising or data sharing through the consent prompt (where presented) and through Android advertising controls.
+          </p>
+        </div>
+
+        <!-- 5. Retention & Deletion -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">5. Data Retention &amp; Deletion</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            Because gameplay data is stored locally on your device, you can delete it at any time by clearing the app’s storage in Android settings or uninstalling Sliding Puzzle.
+          </p>
+          <p class="mt-2.5 text-sm text-[#2D231B] sm:text-base">
+            Data collected or processed by Google AdMob is retained and managed in accordance with Google’s Privacy Policy and data retention practices.
+          </p>
+        </div>
+
+        <!-- 6. Children's Privacy -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">6. Children’s Privacy</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            Sliding Puzzle is intended for a general audience and is not specifically directed to children under 13 (or the applicable age of digital consent in the user’s jurisdiction). Babel does not knowingly collect personal information from children. If you are a parent or guardian and believe a child has shared personal data through the app, please contact us at <a class="policy-link" href="mailto:babel.omrane.dev@gmail.com">babel.omrane.dev@gmail.com</a>.
+          </p>
+        </div>
+
+        <!-- 7. Security -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">7. Security</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            No user accounts or personal profiles are stored on Babel servers. Network communications with Google AdMob and Google’s consent services are encrypted using HTTPS.
+          </p>
+        </div>
+
+        <!-- 8. Changes -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">8. Changes to This Privacy Policy</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            This policy may be updated periodically to reflect app updates, new features, or legal and regulatory requirements. Any changes will be posted on this page with an updated “Last Updated” date.
+          </p>
+        </div>
+
+        <!-- 9. Contact Us -->
+        <div class="p-6 sm:p-8">
+          <h2 class="text-xl font-bold text-[#3B2516]">9. Contact Us</h2>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            If you have any questions about this Privacy Policy or Sliding Puzzle, please contact us:
+          </p>
+          <div class="mt-3 rounded-xl border border-[#E6DAC8] bg-[#FBF8F3] p-4 text-sm text-[#2D231B] sm:text-base">
+            <p><strong>Developer / Studio:</strong> Babel (Babel.Omrane.Dev)</p>
+            <p class="mt-1"><strong>App:</strong> Sliding Puzzle (Android)</p>
+            <p class="mt-1"><strong>Email:</strong> <a class="policy-link font-semibold" href="mailto:babel.omrane.dev@gmail.com">babel.omrane.dev@gmail.com</a></p>
+          </div>
+        </div>
+
+      </article>
+    </section>
+
+    <!-- Visual Divider between Languages -->
+    <div class="section-divider my-4"></div>
+
+    <!-- =================================================================== -->
+    <!-- ARABIC SECTION (RTL)                                                -->
+    <!-- =================================================================== -->
+    <section id="arabic" lang="ar" dir="rtl" class="ar-section page-break-before scroll-mt-20 space-y-6">
+
+      <!-- Arabic Banner Header -->
+      <div class="rounded-2xl border border-[#E6DAC8] border-r-4 border-r-[#B7792B] bg-[#3B2516] px-6 py-5 text-[#F6F1E9] shadow-sm sm:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-2xl font-bold text-white sm:text-3xl">سياسة الخصوصية</h2>
+          <span class="rounded-full border border-[#B7792B]/60 bg-[#B7792B]/20 px-3 py-1 text-xs font-semibold text-[#F7DFBA]">
+            Sliding Puzzle · أندرويد
+          </span>
+        </div>
+        <p class="mt-1.5 text-sm text-[#E5D7C5]">
+          الناشر: <strong class="text-white">Babel (Babel.Omrane.Dev)</strong>
+          <span class="mx-2 text-[#B7792B]">•</span>
+          آخر تحديث: <strong class="text-white">26 ديسمبر 2026</strong>
+        </p>
+      </div>
+
+      <!-- At a Glance Summary Card (AR) -->
+      <div class="policy-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-lg font-bold text-[#3B2516] sm:text-xl">ملخص سريع</h3>
+          <span class="text-xs font-medium text-[#6E5D4F]">تاريخ السريان: 26 ديسمبر 2026</span>
+        </div>
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold">
+            حفظ التقدم محلياً فقط
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold">
+            لا يتطلب إنشاء حساب
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold">
+            إعلانات بانر ومكافأة (AdMob)
+          </div>
+          <div class="accent-badge rounded-xl px-3.5 py-2.5 text-center text-xs font-semibold">
+            يدعم موافقة UMP / GDPR
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Arabic Policy Card -->
+      <article class="policy-card divide-y divide-[#EFE6D8] rounded-2xl">
+
+        <!-- 1. Introduction -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">1. مقدمة ونظرة عامة</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            توضّح سياسة الخصوصية هذه كيف تتعامل <strong>Babel</strong> (<strong>Babel.Omrane.Dev</strong>) مع المعلومات عند استخدامك لتطبيق اللعبة <strong>Sliding Puzzle</strong> على نظام أندرويد. باستخدامك للتطبيق، فإنك توافق على الممارسات الموضّحة في هذه السياسة.
+          </p>
+          <p class="mt-2.5 text-sm text-[#6E5D4F] sm:text-base">
+            <strong>تاريخ السريان / آخر تحديث:</strong> 26 ديسمبر 2026.
+          </p>
+        </div>
+
+        <!-- 2. Local Storage -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">2. المعلومات المحفوظة محلياً على جهازك</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            لا تتطلب لعبة Sliding Puzzle إنشاء حساب أو تسجيل الدخول، ولا تدير Babel أي خوادم لجمع أو تخزين بياناتك الشخصية أو ملفك الشخصي داخل اللعبة.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            يُحفظ تقدمك في اللعب محلياً بالكامل على جهازك باستخدام مساحة التخزين المحلية للتطبيق (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]" dir="ltr">localStorage</code>)، ويشمل ذلك:
+          </p>
+          <ul class="mt-3 list-disc space-y-1.5 pr-5 text-sm text-[#2D231B] sm:text-base">
+            <li>المراحل المكتملة عبر أحجام الشبكة 3×3 و4×4 و5×5 (100 مرحلة لكل حجم).</li>
+            <li>تقييمات النجوم حسب أفضل وقت وعدد حركات لكل مرحلة.</li>
+            <li>سلسلة أيام التحدي اليومي وسجل الإنجاز.</li>
+            <li>الثيمات البصرية المفتوحة (الخشب، الرخام، الذهب، والزليج).</li>
+            <li>تفضيلات الصوت ورصيد التلميحات الحالي.</li>
+          </ul>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>وضع الصورة:</strong> إذا اخترت صورة من جهازك للعب بها في وضع الصورة، فتُستخدم الصورة محلياً داخل اللعبة على جهازك فقط ولا يتم رفعها مطلقاً إلى أي خادم تابع لـ Babel.
+          </p>
+        </div>
+
+        <!-- 3. Advertising & AdMob -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">3. الإعلانات والخدمات الخارجية (Google AdMob)</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            تعرض لعبة Sliding Puzzle <strong>إعلانات بانر</strong> و<strong>إعلانات اختيارية بمكافأة</strong> (يمكن للاعبين مشاهدتها طوعاً للحصول على +3 تلميحات) عبر خدمة <strong>Google AdMob</strong> التابعة لشركة Google LLC. لا يستخدم التطبيق الإعلانات البينية (Interstitial).
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            لتقديم الإعلانات وقياس أدائها والحماية من الاحتيال أو النشاط غير الصالح، قد تقوم خدمة Google AdMob وحزمة Google Mobile Ads SDK بجمع أو معالجة بيانات معيّنة تلقائياً، وتشمل:
+          </p>
+          <ul class="mt-3 list-disc space-y-1.5 pr-5 text-sm text-[#2D231B] sm:text-base">
+            <li>معرّف الإعلانات في أندرويد (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]" dir="ltr">AD_ID</code>).</li>
+            <li>عنوان IP (الذي قد يُستخدم لتقدير الموقع الجغرافي التقريبي).</li>
+            <li>بيانات الجهاز والتطبيق (طراز الجهاز، إصدار نظام التشغيل، وإعدادات الشاشة واللغة).</li>
+            <li>التفاعلات مع الإعلانات (مرات الظهور، النقرات، وإكمال الإعلانات بمكافأة).</li>
+            <li>بيانات التشخيص والأعطال والأداء.</li>
+          </ul>
+          <p class="mt-4 text-sm text-[#2D231B] sm:text-base">
+            لمزيد من التفاصيل حول كيفية جمع Google للبيانات ومعالجتها، يمكنك مراجعة الروابط التالية:
+          </p>
+          <ul class="mt-2 list-disc space-y-1.5 pr-5 text-sm sm:text-base">
+            <li>
+              <a class="policy-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+            </li>
+            <li>
+              <a class="policy-link" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">كيف تستخدم Google المعلومات من المواقع أو التطبيقات التي تستخدم خدماتها</a>
+            </li>
+            <li>
+              <a class="policy-link" href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">تقنيات الإعلان في Google</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 4. Consent Management & Privacy Choices -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">4. إدارة الموافقة وخيارات الخصوصية (GDPR / المملكة المتحدة / EEA / سويسرا و CCPA/CPRA)</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            بالنسبة للمستخدمين في المناطق المشمولة — بما في ذلك المنطقة الاقتصادية الأوروبية (EEA) والمملكة المتحدة وسويسرا — تستخدم لعبة Sliding Puzzle منصة <strong>User Messaging Platform (UMP)</strong> من Google لطلب الموافقة قبل تهيئة AdMob أو تحميل الإعلانات، مما يتيح للمستخدمين اختيار الإعلانات المخصّصة أو غير المخصّصة.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            يمكنك إدارة تخصيص الإعلانات أو إلغاؤه وإعادة تعيين أو حذف معرّف الإعلانات في أي وقت من خلال إعدادات جهاز أندرويد (<code class="rounded bg-[#F6F1E9] px-1.5 py-0.5 text-xs font-semibold text-[#3B2516]" dir="ltr">Settings &gt; Google &gt; Ads</code> — قد يختلف المسار قليلاً حسب الشركة المصنّعة وإصدار النظام)، ومن خلال خيارات الخصوصية داخل التطبيق عند توفرها.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>حقوق اللائحة العامة لحماية البيانات (GDPR):</strong> حيثما ينطبق ذلك قانوناً، يحق للمستخدمين في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا الوصول إلى بياناتهم وتصحيحها أو حذفها أو تقييد معالجتها أو الاعتراض عليها أو طلب نقلها، وسحب الموافقة في أي وقت، وتقديم شكوى لدى هيئة حماية البيانات المحلية.
+          </p>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            <strong>إشعار CCPA/CPRA (قوانين الخصوصية في كاليفورنيا والولايات الأمريكية):</strong> لا تقوم Babel ببيع المعلومات الشخصية للمستخدمين، ويمكن الحد من الإعلانات الموجّهة أو مشاركة البيانات عبر نافذة الموافقة (عند ظهورها) وإعدادات الإعلانات في أندرويد.
+          </p>
+        </div>
+
+        <!-- 5. Retention & Deletion -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">5. الاحتفاظ بالبيانات وحذفها</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            نظراً لأن بيانات اللعب تُحفظ محلياً على جهازك، يمكنك حذفها في أي وقت عن طريق مسح بيانات التطبيق من إعدادات أندرويد أو إلغاء تثبيت لعبة Sliding Puzzle.
+          </p>
+          <p class="mt-2.5 text-sm text-[#2D231B] sm:text-base">
+            تُدار البيانات التي تجمعها أو تعالجها Google AdMob وتُحفظ وفقاً لسياسة خصوصية Google وممارسات الاحتفاظ بالبيانات الخاصة بها.
+          </p>
+        </div>
+
+        <!-- 6. Children's Privacy -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">6. خصوصية الأطفال</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            تستهدف لعبة Sliding Puzzle الجمهور العام وليست موجّهة خصيصاً للأطفال دون سن 13 عاماً (أو سن الموافقة الرقمية المعمول به في بلد المستخدم). لا تجمع Babel معلومات شخصية من الأطفال عن علم. إذا كنت ولي أمر أو وصياً وتعتقد أن طفلاً قد شارك بيانات شخصية عبر التطبيق، يُرجى التواصل معنا عبر البريد الإلكتروني <a class="policy-link" href="mailto:babel.omrane.dev@gmail.com" dir="ltr">babel.omrane.dev@gmail.com</a>.
+          </p>
+        </div>
+
+        <!-- 7. Security -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">7. الأمان</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            لا يتم تخزين أي حسابات مستخدمين أو ملفات شخصية على خوادم Babel. كما أن جميع الاتصالات الشبكية مع Google AdMob وخدمات الموافقة من Google مشفّرة باستخدام بروتوكول HTTPS.
+          </p>
+        </div>
+
+        <!-- 8. Changes -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">8. التغييرات على سياسة الخصوصية</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            قد يتم تحديث هذه السياسة من وقت لآخر لتعكس تحديثات التطبيق أو الميزات الجديدة أو المتطلبات القانونية والتنظيمية. سيتم نشر أي تحديثات على هذه الصفحة مع تعديل تاريخ «آخر تحديث».
+          </p>
+        </div>
+
+        <!-- 9. Contact Us -->
+        <div class="p-6 sm:p-8">
+          <h3 class="text-xl font-bold text-[#3B2516]">9. تواصل معنا</h3>
+          <p class="mt-3 text-sm text-[#2D231B] sm:text-base">
+            إذا كانت لديك أي أسئلة حول سياسة الخصوصية هذه أو حول لعبة Sliding Puzzle، يُرجى التواصل معنا عبر:
+          </p>
+          <div class="mt-3 rounded-xl border border-[#E6DAC8] bg-[#FBF8F3] p-4 text-sm text-[#2D231B] sm:text-base">
+            <p><strong>المطوّر / الاستوديو:</strong> <span dir="ltr">Babel (Babel.Omrane.Dev)</span></p>
+            <p class="mt-1"><strong>التطبيق:</strong> <span dir="ltr">Sliding Puzzle (Android)</span></p>
+            <p class="mt-1"><strong>البريد الإلكتروني:</strong> <a class="policy-link font-semibold" href="mailto:babel.omrane.dev@gmail.com" dir="ltr">babel.omrane.dev@gmail.com</a></p>
+          </div>
+        </div>
+
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-8 border-t border-[#E6DAC8] bg-[#EFE8DC]/70">
+    <div class="mx-auto flex max-w-4xl flex-col items-center justify-between gap-3 px-4 py-6 text-center text-xs text-[#6E5D4F] sm:flex-row sm:px-6 sm:text-left sm:text-sm">
+      <p>© 2026 Babel (Babel.Omrane.Dev). All rights reserved.</p>
+      <a href="#top" class="no-print policy-link font-semibold">Back to top ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
